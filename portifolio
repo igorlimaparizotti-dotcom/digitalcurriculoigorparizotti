@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Igor Parizotti — Portfólio / Currículo</title>
+<meta name="description" content="Igor Parizotti — Estudante de Gestão em TI. Portfólio com experiência em atendimento, habilidades em programação, análise de dados, banco de dados, Excel avançado, Power BI e segurança da informação." />
+<meta name="keywords" content="Tecnologia da Informação, TI, Python, Banco de Dados, Excel Avançado, Power BI, Inteligência Artificial, Segurança da Informação, Análise de Dados, Programação, Igor Parizotti" />
+<link rel="canonical" href="https://curriculoigorlparizotti.netlify.app/" />
+<style>
+:root{
+--bg:#ffffff; /* usa cores atuais do site: fundo claro */
+--surface:#f7f8fb;
+--text:#111217;
+--muted:#6b7280;
+--accent:#0b5fff; /* destaque sutil */
+--card-radius:12px;
+--max-w:960px;
+font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+*{box-sizing:border-box}
+body{background:var(--bg); color:var(--text); margin:0; padding:32px; -webkit-font-smoothing:antialiased}
+.container{max-width:var(--max-w); margin:0 auto}
+header{display:flex; gap:16px; align-items:center; margin-bottom:20px}
+.avatar{width:88px; height:88px; border-radius:10px; background:linear-gradient(135deg,var(--surface),#e9eef8); display:flex; align-items:center; justify-content:center; font-weight:700; color:var(--muted)}
+h1{font-size:20px; margin:0}
+.subtitle{color:var(--muted); font-size:14px}
+.top-actions{margin-left:auto; display:flex; gap:8px}
+.btn{background:transparent; border:1px solid #e6e9ef; padding:8px 12px; border-radius:8px; cursor:pointer; font-weight:600}
+.btn-primary{background:var(--accent); color:white; border:0}
+
+
+main{display:grid; grid-template-columns: 1fr; gap:16px}
+.card{background:var(--surface); padding:18px; border-radius:var(--card-radius); box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+
+
+/* Tabs */
+.tabs{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px}
+.tab-btn{background:transparent; border:0; padding:10px 14px; border-radius:10px; cursor:pointer; font-weight:600; color:var(--muted)}
+.tab-btn.active{background:white; color:var(--text); box-shadow:0 4px 12px rgba(2,6,23,0.06); border:1px solid #eef2ff}
+
+
+.tab-content{padding-top:8px}
+section h2{font-size:16px; margin:0 0 8px}
+p{margin:0 0 10px}
+
+
+.two-col{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+.list{display:flex; flex-direction:column; gap:8px}
+.skill{display:flex; justify-content:space-between; align-items:center; gap:12px}
+.skill .name{font-weight:600}
+.meta{color:var(--muted); font-size:13px}
+
+
+footer{margin-top:24px; text-align:center; color:var(--muted); font-size:13px}
+
+
+/* responsive */
+@media (max-width:720px){
+.two-col{grid-template-columns:1fr}
+header{flex-direction:row}
+}
+
+
+/* small helper */
+.tag{background:#eef2ff; color:var(--accent); padding:6px 8px; border-radius:999px; font-weight:700; font-size:12px}
+a.link{color:var(--accent); text-decoration:none}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="avatar">IP</div>
+<div>
+<h1>Igor Parizotti</h1>
+<div class="subtitle">Estudante de Gestão em Tecnologia da Informação — Interessado em Programação, Análise de Dados e Segurança da Informação</div>
+</div>
+
+
+<div class="top-actions">
+<a class="btn" href="mailto:igorparizotti@gmail.com">Contato</a>
+<a class="btn" href="http://www.linkedin.com/in/igor-parizotti" target="_blank">LinkedIn</a>
+<a class="btn btn-primary" href="#" id="downloadResume">Baixar CV</a>
+</div>
+</header>
+</html>
